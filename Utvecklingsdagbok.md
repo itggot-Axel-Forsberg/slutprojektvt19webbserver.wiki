@@ -1,5 +1,13 @@
 # Utvecklingsdagbok Slutprojekt
 
+## 2019-03-28
+### Vad har du gjort idag?
+Jag har gjort ett ER-diagram för min sida och jag har gjort databasen på min sida.
+### Vilka problem hade du?
+Det var jobbigt att göra ett ER-diagram för att jag inte hade så bra koll på det.
+### Vad ska du göra nästa gång?
+Lägga in ruby kod och börja göra funktionerna som ska finnas på sidan.
+
 ## 2019-03-21
 ### Vad har du gjort idag?
 Idag har jag tänkt upp vad jag vill göra som slutprojekt och skrivit en projektplan för projektet.
