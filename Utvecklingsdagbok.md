@@ -1,5 +1,13 @@
 # Utvecklingsdagbok Slutprojekt
 
+## 2019-04-04
+### Vad har du gjort idag?
+Jag har arbetat med min login och min register funktion inuti model.rb och försökt få dem att fungera.
+### Vilka problem hade du?
+Jag hade problem med min login och min register funktion inuti model.rb eftersom jag fick syntax error och att jag inte visste vad jag ville plocka ut för information från min login funktion.
+### Vad ska du göra nästa gång?
+Nästa gång tänker jag göra klart min login och register funktion och börja arbeta med store-sidan och dessutom börja arbeta på min order funktion.
+
 ## 2019-03-28
 ### Vad har du gjort idag?
 Jag har gjort ett ER-diagram för min sida och jag har gjort databasen på min sida.
