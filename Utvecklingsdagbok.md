@@ -1,4 +1,11 @@
 # Utvecklingsdagbok Slutprojekt
+## 2019-04-11
+### Vad har du gjort idag?
+Idag har jag gjort klar min register och min login funktion. 
+### Vilka problem hade du?
+Jag hade problem att hitta några syntaxfel vilket gjorde att mycket tid slösades på min register och min login funktion.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag arbeta vidare på min affärssida och försöka komma så långt som möjligt med det.
 
 ## 2019-04-04
 ### Vad har du gjort idag?
