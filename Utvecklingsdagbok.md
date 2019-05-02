@@ -1,4 +1,15 @@
 # Utvecklingsdagbok Slutprojekt
+
+## 2019-05-02
+### Vad har du gjort idag?
+Jag gjorde klart min store/affärssida så att den visar bilder, pris och namn på produkterna.
+Jag började sen arbeta på orders funktion och märkte att jag skulle behöva en ny tabell som jag kallar cart som lagrar ens producter i en sorts 'kundvagn' tills man shoppat  klart och checkar ut. Jag blev inte helt klar med orders funktionen än.
+### Vilka problem hade du?
+Det var svårt att lista ut att jag behövde ha en till tabell då jag behövde lagra alla produkter i en och samma order med samma order id. Dessutom var funktionen som ska lägga till orders från min cart ganska klurig att tänka ut.
+### Vad ska du göra nästa gång?
+Nästa gånga ska jag göra klart min cart och orders-funktion. Efter detta ska jag göra så att man kan ha olika behörigheter som att vara privatperson eller företag så att t.ex. priset blir annorlunda.
+
+
 ## 2019-04-11
 ### Vad har du gjort idag?
 Idag har jag gjort klar min register och min login funktion. 
