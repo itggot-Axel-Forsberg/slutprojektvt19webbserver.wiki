@@ -1,4 +1,11 @@
 # Utvecklingsdagbok Slutprojekt
+## 2019-05-09
+### Vad har du gjort idag?
+Jag började lägga in dokumentation i min controller.rb.
+### Vilka problem hade du?
+Det var svårt att veta vad som skulle dokumenteras. Dessutom var jag inte klar med min sida.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag fortsätta arbeta på min sida och på min dokumentation.
 
 ## 2019-05-02
 ### Vad har du gjort idag?
