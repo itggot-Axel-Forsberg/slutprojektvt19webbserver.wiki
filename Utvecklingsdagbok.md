@@ -1,4 +1,13 @@
 # Utvecklingsdagbok Slutprojekt
+
+## 2019-05-19
+### Vad har du gjort idag?
+Jag fixade klart min funktion som lägger till en ny order och min funktion som lägger till en produkt i order inuti min model.rb. Jag började också arbeta på min cartsida som visar vilka produkter man har i ordern.
+### Vilka problem hade du?
+Jag hade först problem med min model som ska innehålla mina funktioner och jag fick ett error jag inte kunde rätta till så jag kommenterade ut den tillfälligt. Efter detta hade jag problemet att värdena jag satte in i min databas hade fel värden så jag fick felsöka vilka värden det var som skapade felen och rätta till dem.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag fortsätta arbeta med min cartsida och sedan fortsätta med annat arbete på sidan.
+
 ## 2019-05-09
 ### Vad har du gjort idag?
 Jag började lägga in dokumentation i min controller.rb.
