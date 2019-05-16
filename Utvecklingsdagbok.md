@@ -1,6 +1,6 @@
 # Utvecklingsdagbok Slutprojekt
 
-## 2019-05-19
+## 2019-05-16
 ### Vad har du gjort idag?
 Jag fixade klart min funktion som lägger till en ny order och min funktion som lägger till en produkt i order inuti min model.rb. Jag började också arbeta på min cartsida som visar vilka produkter man har i ordern.
 ### Vilka problem hade du?
