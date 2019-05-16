@@ -1,6 +1,14 @@
 # Utvecklingsdagbok Slutprojekt
 
-## 2019-05-16
+## 2019-05-16 (hemma)
+### Vad har du gjort idag?
+Jag gjorde klart min cart sida så att den visar alla produkter användaren har i sin aktuella order och priset för de produkterna. Jag la också in så man kan se det totala priset för alla produkter i ordern. Jag ändrade också min funktion som lägger till en produkt i order.
+### Vilka problem hade du?
+Det var svårt att veta hur jag skulle göra för att den inte skulle göra en ny order även om jag redan hade en ofärdig order. Dessutom hade jag lite problem med olika variabelvärden med nycklar i sig.
+### Vad ska du göra nästa gång?
+Göra klart checkoutsidan där man slutför sin order.
+
+## 2019-05-16 (lektion)
 ### Vad har du gjort idag?
 Jag fixade klart min funktion som lägger till en ny order och min funktion som lägger till en produkt i order inuti min model.rb. Jag började också arbeta på min cartsida som visar vilka produkter man har i ordern.
 ### Vilka problem hade du?
