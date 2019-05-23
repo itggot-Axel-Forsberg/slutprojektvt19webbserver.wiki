@@ -1,5 +1,17 @@
 # Utvecklingsdagbok Slutprojekt
 
+## 2019-05-23
+### Vad har du gjort idag?
+Jag gjorde en checkoutsida som gör klart ens beställning. Jag securade mina routes med hjälp av before do så man inte kan komma åt vissa sidor om man inte är inloggad.
+
+Lade till ett ER-diagram som stämmer överens med databasstrukturen.  Lade till felhantering då man inte skrev något när man loggade in eller när man försökte köpa 0 eller negativt antal produkter. Använde mig dessutom av helpers för att  göra så att man fick rätt felmeddelanden vid t.ex. felaktig inloggning. Rättade också till min funktion som la till nya produkter.
+### Vilka problem hade du?
+Min funktion som lade till orderitems fungerade inte när jag hade korrekt när jag hade två orders där den ena var betalad och den andra obetald.
+
+Det var också krångligt att göra att rätt errormeddelande visades och att få det att visas på samma route som innan med if satser. Ett annat problem jag inte än ficat är att så fort man får error en gång så kommer errormeddelande visas på alla routes där det kan ske error. 
+### Vad ska du göra nästa gång?
+Jag ska rätta till felet med errormeddelanden och sedan kommentera alla min routes och funktioner.
+
 ## 2019-05-16 (hemma)
 ### Vad har du gjort idag?
 Jag gjorde klart min cart sida så att den visar alla produkter användaren har i sin aktuella order och priset för de produkterna. Jag la också in så man kan se det totala priset för alla produkter i ordern. Jag ändrade också min funktion som lägger till en produkt i order.
@@ -32,7 +44,6 @@ Jag började sen arbeta på orders funktion och märkte att jag skulle behöva e
 Det var svårt att lista ut att jag behövde ha en till tabell då jag behövde lagra alla produkter i en och samma order med samma order id. Dessutom var funktionen som ska lägga till orders från min cart ganska klurig att tänka ut.
 ### Vad ska du göra nästa gång?
 Nästa gånga ska jag göra klart min cart och orders-funktion. Efter detta ska jag göra så att man kan ha olika behörigheter som att vara privatperson eller företag så att t.ex. priset blir annorlunda.
-
 
 ## 2019-04-11
 ### Vad har du gjort idag?
