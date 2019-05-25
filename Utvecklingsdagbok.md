@@ -1,5 +1,13 @@
 # Utvecklingsdagbok Slutprojekt
 
+## 2019-05-24
+### Vad har du gjort idag?
+Jag fortsatte att dokumentera funktioner på sidan. Jag gjorde också en sida där användaren kan se sina orders och så lade jag till en funktion så man kan ta bort enskilda produkter ur sin aktuella order.
+### Vilka problem hade du?
+Jag hade problem med min profil sida och att sidan skulle fungera även om användaren inte har några orders. Jag hade också problemet att alla användarens orders uppdaterades när endast en skulle ändras.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag lägga till en funktion som tar bort en betald order och sen göra klart dokumentationen.
+
 ## 2019-05-23
 ### Vad har du gjort idag?
 Jag gjorde en checkoutsida som gör klart ens beställning. Jag securade mina routes med hjälp av before do så man inte kan komma åt vissa sidor om man inte är inloggad.
