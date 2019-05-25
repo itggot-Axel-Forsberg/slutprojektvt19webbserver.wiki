@@ -3,7 +3,7 @@
 ### Vad har du gjort idag?
 Lade till funktionen deleteorder som tar bort en existerande order från databasen.
 Jag skrev färdigt dokumentationen för funktionerna i model.rb och controller.rb.
-Jag fixade så man kan komma åt dokumentationen i yardoc och skrev klart min projektplan
+Jag fixade så man kan komma åt dokumentationen i den genererade sidan med yardoc och skrev klart min projektplan.
 ### Vilka problem hade du?
 Jag fick errormeddelanden när jag körde yardoc kommandot som skapar en sida med ens dokumentation men jag fick sedan på att dessa errormeddelanden inte spelade någon roll.
 ### Vad ska du göra nästa gång?
